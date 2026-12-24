@@ -1,50 +1,31 @@
-## Bem-vindo(a)! Eu me chamo João Pedro Medeiros e esse é meu github, espero que goste!
-</br>
+<div align="center">
 
-<p>Aluno da USP - Cursando Engenharia de Computação.</p>
-<p>Meus projetos são quase todos privados, trabalhando em um grande agora!</p>
+<img src="https://raw.githubusercontent.com/joaoistfrei/joaoistfrei/main/banner.svg" width="100%" alt="João Pedro Medeiros, Engenharia de Computação na USP"/>
 
- <div>
-  <a href="https://github.com/joaoistfrei">
-   <img align="center" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoistfrei&layout=compact&langs_count=16&theme=tokyonight"/>
-  <img align="center" height="150" src="https://github-readme-stats.vercel.app/api?username=joaoistfrei&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues"/>
-</div>
- 
+### 👋 Bem-vindo(a)! Esse é meu GitHub, espero que goste!
 
- ## Skills
-<div style="display: inline_block"><br>
-  <img height="40" align="center" alt="joao-c" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-plain.svg">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
- <img height="40" align="center" alt="joao-cpp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-plain.svg">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
- <img height="40" align="center" alt="joao-java" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-plain.svg">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" align="center" alt="joao-js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-plain.svg">
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" align="center" alt="joao-c" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" align="center" alt="joao-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-plain.svg">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" align="center" alt="joao-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-plain.svg">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img height="40" align="center" alt="joao-mysql" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
- &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</div>
-  
-</br>
+🎓 Aluno da **USP**, cursando **Engenharia de Computação**<br>
+🔒 Meus projetos são quase todos privados, **trabalhando em um grande agora!**
 
-## Contact 
-<div> 
-  <a href="https://www.linkedin.com/in/joão-pedro-m-medeiros-095a83265" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://instagram.com/joaopedro.mm" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "mailto: joaomedeiros2004@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
- </br>
-</br>
- 
+<a href="https://www.linkedin.com/in/joão-pedro-m-medeiros-095a83265"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/joaopedro.mm"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="mailto:joaomedeiros2004@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+
+## 🛠️ Skills
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,mysql" alt="C, C++, Java, Python, JavaScript, HTML, CSS, MySQL"/>
+
+## 📊 Stats
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joaoistfrei&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues&hide_border=true" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoistfrei&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas"/>
+
+## 🐍 Minhas contribuições
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joaoistfrei/joaoistfrei/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/joaoistfrei/joaoistfrei/output/github-contribution-grid-snake.svg">
+  <img alt="Cobrinha percorrendo minhas contribuições" src="https://raw.githubusercontent.com/joaoistfrei/joaoistfrei/output/github-contribution-grid-snake.svg">
 </picture>
- 
+
 </div>
