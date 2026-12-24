@@ -17,7 +17,7 @@
 
 ## 📊 Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=joaoistfrei&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues&hide_border=true" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=joaoistfrei&show_icons=true&theme=tokyonight&count_private=true&hide=issues&hide_border=true" alt="Estatísticas do GitHub"/>
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaoistfrei&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas"/>
 
 ## 🐍 Minhas contribuições
